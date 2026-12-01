@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated libcnb to 0.32.2, which fixes events emitted during error handling not being exported in OpenTelemetry traces. ([#232](https://github.com/heroku/buildpacks-deb-packages/pull/232))
+
 ## [1.0.2] - 2026-10-05
 
 ### Changed
