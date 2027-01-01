@@ -33,7 +33,7 @@ tokio-tar = "0.3"
 tokio-util = { version = "0.7", default-features = false, features = ["compat", "io"] }
 toml_edit = "0.25"
 tracing = "0.1"
-walkdir = "2"
+walkdir = "3"
 
 [dev-dependencies]
 insta = { version = "1", features = ["filters"] }
